@@ -29,3 +29,5 @@ project.json
 draft.json
 release.json
 delivery.json
+
+/dist/
