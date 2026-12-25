@@ -1,0 +1,30 @@
+{
+  "project_id": "synthetic-project",
+  "template": {
+    "source_id": "TPL",
+    "sha256": "替换为本项目已登记模板的 SHA-256"
+  },
+  "sections": [
+    {
+      "after": "技术响应",
+      "title": "导入校验方案",
+      "level": 2,
+      "basis": "合成需求 S 第 1 段要求列明失败记录。拟逐行校验，重试策略待确认。",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "拟逐行检查必填字段，向操作人员列明失败记录及原因。",
+          "clause_ids": ["C1"]
+        },
+        {
+          "type": "table",
+          "rows": [
+            ["校验项", "拟处理方式"],
+            ["必填字段缺失", {"text": "返回行号和缺失字段名，供更正后重试。", "score_ids": ["T1"]}]
+          ]
+        },
+        {"type": "image", "path": "流程.png", "width_cm": 8}
+      ]
+    }
+  ]
+}

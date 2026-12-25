@@ -1,0 +1,11 @@
+{
+  "project_id": "synthetic-project",
+  "scope": "M1_M2",
+  "stage": "M2_analysis",
+  "company_root": null,
+  "inputs": [],
+  "matrix": "analysis/技术响应矩阵.csv",
+  "scoring_map": "analysis/评分项映射.csv",
+  "score_totals": {"price": 0, "business": 0, "technical": 0},
+  "approval": "No G1/G2 approval is implied by this configuration"
+}

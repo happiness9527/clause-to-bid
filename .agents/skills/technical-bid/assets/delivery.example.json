@@ -1,0 +1,41 @@
+{
+  "mode": "acceptance",
+  "items": [
+    {
+      "number": "一、01",
+      "name": "演示说明及配套数据",
+      "kind": "material",
+      "materials": [
+        {
+          "source_id": "DEMO-01",
+          "source": "资料/说明.txt",
+          "target": "01 演示/说明.txt",
+          "sha256": "26d6553158a875f7e7010bd0cd56f26f30f29658270ccd81ff9d90e3add7a71a",
+          "evidence": "synthetic",
+          "depends_on": ["DEMO-02"]
+        },
+        {
+          "source_id": "DEMO-02",
+          "source": "资料/data/样例 #1.csv",
+          "target": "01 演示/data/样例 #1.csv",
+          "sha256": "5e7a2bfefe981a6208b40cc25007412a30166e27326fcaa737d3fd54419440f3",
+          "evidence": "synthetic"
+        }
+      ]
+    },
+    {
+      "number": "附-02",
+      "name": "系统交权说明",
+      "kind": "handover",
+      "materials": [
+        {
+          "source_id": "DOC-03",
+          "source": "资料/交权说明.txt",
+          "target": "02 交接/交权说明.txt",
+          "sha256": "e578790f07445197283b18f64a34706d4e8659954fad91f128192c7cd58a2917",
+          "evidence": "instructions"
+        }
+      ]
+    }
+  ]
+}

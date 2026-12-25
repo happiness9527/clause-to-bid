@@ -1,0 +1,4 @@
+interface:
+  display_name: "技术标编制与交付"
+  short_description: "招标解析、证据与评分追溯、按模板成稿、五视角审查和正式交付核验"
+  default_prompt: "使用 $technical-bid 按本项目的招标文件、有效补遗和指定模板梳理投标范围，建立响应矩阵，按授权编制、复核并交付。"

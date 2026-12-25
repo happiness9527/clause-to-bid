@@ -1,0 +1,12 @@
+# Python 3.12，技能脚本所需的文档处理库
+python-docx==1.2.0
+openpyxl==3.1.5
+pypdf==6.21.4
+
+# 仅 tests/synthetic_smoke.py 生成合成样张时使用
+Pillow==13.0.0
+
+# 固定上述文档处理库在验证环境中的间接依赖
+lxml==6.1.1
+typing_extensions==4.16.0
+et-xmlfile==2.0.0

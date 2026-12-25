@@ -1,0 +1,135 @@
+{
+  "project_id": "synthetic-project",
+  "company_id": "synthetic-bidder",
+  "deliverables": [
+    {
+      "path": "final/bid.docx",
+      "render": "review/bid.pdf"
+    },
+    {
+      "path": "final/service.pdf"
+    }
+  ],
+  "responses": {
+    "C1": {
+      "kind": "fact",
+      "strategy": "以验收报告说明已交付的告警功能",
+      "anchor": {
+        "path": "final/bid.docx",
+        "locator": "word/document.xml#p000001",
+        "quote": "告警功能已通过验收"
+      },
+      "scores": {
+        "S1": {
+          "path": "final/bid.docx",
+          "locator": "word/document.xml#p000001",
+          "quote": "告警功能已通过验收"
+        }
+      },
+      "evidence": [
+        "E1"
+      ]
+    },
+    "C2": {
+      "kind": "planned",
+      "strategy": "按授权范围承诺拟建服务台",
+      "anchor": {
+        "path": "final/service.pdf",
+        "locator": "page:1",
+        "quote": "We will build a service desk"
+      },
+      "scores": {
+        "S2": {
+          "path": "final/service.pdf",
+          "locator": "page:1",
+          "quote": "We will build a service desk"
+        }
+      },
+      "evidence": [
+        "E2"
+      ]
+    }
+  },
+  "evidence": {
+    "E1": {
+      "kind": "fact",
+      "clause_ids": [
+        "C1"
+      ],
+      "project_id": "synthetic-project",
+      "company_id": "synthetic-bidder",
+      "valid_from": "2025-01-01",
+      "valid_until": "2035-12-31",
+      "path": "proof/acceptance.txt",
+      "sha256": "<文件SHA256>"
+    },
+    "E2": {
+      "kind": "authorization",
+      "clause_ids": [
+        "C2"
+      ],
+      "project_id": "synthetic-project",
+      "company_id": "synthetic-bidder",
+      "valid_from": "2025-01-01",
+      "valid_until": "2035-12-31",
+      "path": "proof/authority.txt",
+      "sha256": "<文件SHA256>"
+    }
+  },
+  "issues": {
+    "I1": {
+      "role": "technical",
+      "severity": "major",
+      "description": "服务范围未写明",
+      "fix": "已补入服务台建设范围"
+    }
+  },
+  "records": {
+    "g1": {
+      "path": "review/g1.json",
+      "sha256": "<文件SHA256>"
+    },
+    "reviews": {
+      "technical": {
+        "path": "review/technical.json",
+        "sha256": "<文件SHA256>"
+      },
+      "business": {
+        "path": "review/business.json",
+        "sha256": "<文件SHA256>"
+      },
+      "compliance": {
+        "path": "review/compliance.json",
+        "sha256": "<文件SHA256>"
+      },
+      "delivery": {
+        "path": "review/delivery.json",
+        "sha256": "<文件SHA256>"
+      },
+      "editorial": {
+        "path": "review/editorial.json",
+        "sha256": "<文件SHA256>"
+      }
+    },
+    "closures": {
+      "I1": {
+        "path": "review/I1.json",
+        "sha256": "<文件SHA256>"
+      }
+    },
+    "pages": {
+      "final/bid.docx": {
+        "path": "review/bid-pages.json",
+        "sha256": "<文件SHA256>"
+      },
+      "final/service.pdf": {
+        "path": "review/service-pages.json",
+        "sha256": "<文件SHA256>"
+      }
+    },
+    "signoff": {
+      "path": "review/signoff.json",
+      "sha256": "<文件SHA256>"
+    }
+  }
+}
